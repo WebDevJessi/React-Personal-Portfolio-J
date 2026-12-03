@@ -7,6 +7,7 @@ const navLinks = [
   { href: "#projects", label: "Projects" },
   { href: "#experience", label: "Experience" },
   { href: "#testimonials", label: "Testimonials" },
+  { href: "#contact", label: "Contact" }
 ];
 
 export const Navbar = () => {
@@ -34,7 +35,7 @@ export const Navbar = () => {
           href="#"
           className="text-xl font-bold tracking-tight hover:text-primary"
         >
-          PM<span className="text-primary">.</span>
+          JS<span className="text-primary">.</span>
         </a>
 
         {/* Desktop Nav */}
@@ -50,11 +51,6 @@ export const Navbar = () => {
               </a>
             ))}
           </div>
-        </div>
-
-        {/* CTA Button */}
-        <div className="hidden md:block">
-          <Button size="sm">Contact Me</Button>
         </div>
 
         {/* Mobile Menu Button */}
@@ -80,10 +76,6 @@ export const Navbar = () => {
                 {link.label}
               </a>
             ))}
-
-            <Button onClick={() => setIsMobileMenuOpen(false)}>
-              Contact Me
-            </Button>
           </div>
         </div>
       )}
