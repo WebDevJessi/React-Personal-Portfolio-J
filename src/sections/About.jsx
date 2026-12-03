@@ -45,19 +45,20 @@ export const About = () => {
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
                 <p>
-                    Watching the code compile and piece together several components in an end-to-end
-                    system integration is why I love what I do as a Software Engineer. 
-                    My career started out with my love for puzzles and creating profile pages 
-                    during peak Y2K blogging days with HTML and CSS. From there, I wanted to learn more
-                    about software and had an overall curiousity for how things work on the web. 
+                    Watching lines of code come together to create something bigger has always been one of my favorite parts of being a 
+                    Software Engineer. My interest in technology started with
+                    a love for puzzles and creating profile pages during the peak Y2K blogging days, 
+                    experimenting with HTML and CSS long before I knew where that curiosity would lead. 
+                    I've always been fascinated by how things work behind the scenes, especially on the web, 
+                    and that curiosity eventually grew into a career in software development.
                 </p>
                 <p>
-                    Now I have 4 years of Software Engineer experience under my belt, but the 
-                    simplicity of code and building software still keeps me going. I specialize in Angular, Node.js, TypeScript, 
-                    and Java, supporting Enterprise systems with my love of complex　system integrations. 
-                    I untangle the spaghetti code and dig into the messy problems to find answers. 
-                    I seek new opportunities that will allow me to grow my passion for software as well as 
-                    learn new technologies along the way. 
+                    With 4+ years of professional experience, I still find the same excitement in writing code, 
+                    solving problems, and seeing all the pieces come together. I primarily work with Angular, Node.js, TypeScript, 
+                    and Java, building and supporting enterprise applications with a particular interest in complex system integrations. 
+                    I enjoy digging into the messy problems, untangling spaghetti code, and figuring out how to make things work better.
+                    I'm always looking for opportunities to keep learning, take on new challenges, and work with technologies that push
+                     me to grow as an engineer.
                 </p>
             </div>
 
